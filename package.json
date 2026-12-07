@@ -1,0 +1,12 @@
+{
+  "name": "webc-component-watch-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "watch": "eleventy --watch"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "4.0.0-alpha.12",
+    "@11ty/eleventy-plugin-webc": "0.12.0-beta.8"
+  }
+}
